@@ -1045,6 +1045,7 @@ section.show {
 .img-box img {
   border-radius: 50%;
   width: 80%;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   margin-top: 2%;
   position: relative;
@@ -1242,6 +1243,7 @@ section.show {
   transform: scale(0.95);
   animation: scaleIn 0.5s ease forwards;
   box-shadow: var(--card-shadow);
+  width: 200px;
 }
 
 .icon-box:nth-child(1) {
@@ -2219,6 +2221,11 @@ footer a i {
     box-shadow: -5px 0 30px rgba(0, 0, 0, 0.5);
     border-left: 1px solid var(--border-color);
     overflow-y: auto;
+  }
+
+  .icon-box {
+    width: 100%;
+    max-width: 300px;
   }
 
   .navlist li.mobile-buttons {
