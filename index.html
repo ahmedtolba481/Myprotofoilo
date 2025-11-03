@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ahmed Tolba - Frontend Developer & C++ Programmer. CS & AI Student specializing in modern web development with React, JavaScript, and responsive design.">
+    <meta name="keywords" content="Frontend Developer, Web Developer, React Developer, C++ Programmer, Portfolio, Web Design">
+    <meta name="author" content="Ahmed Tolba">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ahmed Tolba - Frontend Developer & C++ Programmer">
+    <meta property="og:description" content="Professional Frontend Developer specializing in modern web development with React, JavaScript, and responsive design.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Ahmed Tolba - Frontend Developer">
+    <meta property="twitter:description" content="Professional Frontend Developer specializing in modern web development.">
+    
+    <title>Ahmed Tolba | Frontend Developer & C++ Programmer</title>
+    
+    <!-- Preconnect to external domains for faster resource loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Fonts - Load from HTML instead of CSS @import -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="Style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet' media="print" onload="this.media='all'">
+    <noscript><link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'></noscript>
+    
+    <!--FONTAWESOM-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    
+    <!--LOGO-->
+    <link rel="icon" type="image/png" href="img/logo2.png">
+</head>
+
+<body>
+    <div class="hero-image">
+        <div class="hero-card">
+            <div class="card-glow"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+            <div class="hero-image-content">
+                <div class="image-placeholder">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+<!--header site -->
+    <header>
+        <div class="scroll-progress"></div>
+        <div class="logo">
+            <img src="img/logo2.png" alt="Tolba Logo" class="logo-img" width="45" height="45" loading="eager" decoding="async">
+            <span class="logo-text">Tolba</span>
+        </div>
+        <ul class="navlist">
+            <li><a href="#home" style="--i:1;">Home</a></li>
+            <li><a href="#about" style="--i:2;">About</a></li>
+            <li><a href="#skills" style="--i:3;">Skills</a></li>
+            <li><a href="#services" style="--i:4;">Services</a></li>
+            <li><a href="#portfolio" style="--i:5;">Portfolio</a></li>
+            <li><a href="#contact" style="--i:6;">Contact</a></li>
+        </ul>
+        <div class="header-actions">
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light mode">
+                <i class='bx bx-sun' id="theme-icon"></i>
+            </button>
+            <div id="menu-icon" class="bx bx-menu"></div>
+        </div>
+    </header>
+<!--home section ------------------------------------------------------------->
+    <section id="home" class="home">
+        <div class="home-content scroll-scale">
+            <h1>Hi! I'm Ahmed Tolba</h1>
+            <div class="change-text">
+                <h3>And I'm</h3>
+                <h3>
+                    <!-- <span class="word">Full Stack&nbsp;.NET</span> -->
+                    <span class="word">Front-end&nbsp;Developer</span>
+                    <span class="word">c++&nbsp;Developer</span>
+                </h3>
+            </div>
+
+            <div class="btn-box">
+                <a href="Ahmed_Tolba.pdf" class="btn" download="Ahmed_Tolba_CV.pdf">Download CV</a>
+            </div>
+
+            <div class="social-icon">
+                <a href="https://mail.google.com/mail/?view=cm&to=atolba388@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Send email to Ahmed Tolba"><i class='bx bxl-gmail'></i></a>
+                <a href="https://www.linkedin.com/in/ahmed-tolba-c345/" target="_blank" rel="noopener noreferrer" aria-label="Visit Ahmed Tolba's LinkedIn profile"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/ahmedtolba481" target="_blank" rel="noopener noreferrer" aria-label="Visit Ahmed Tolba's GitHub profile"><i class='bx bxl-github'></i></a>
+            </div>
+        </div>
+<!----------------------------------------------------------------------------------------------------------------------------------->        
+
+        <div class="home-image  scroll-scale">
+            <div class="img-box">
+                <img src="img/ahmed.jpg" alt="Ahmed Tolba" width="400" height="400" loading="eager" decoding="async">
+
+            </div>
+            <div class="liquid-shape">
+                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                    width="100%" id="blobSvg">
+                    <path fill="#6366f1">
+                        <animate attributeName="d" dur="20000ms" repeatCount="indefinite" values="
+                        M466.5,305.5Q442,361,389.5,381Q337,401,293.5,450Q250,499,207,448.5Q164,398,127,370Q90,342,83,296Q76,250,80,202Q84,154,104.5,94Q125,34,187.5,27Q250,20,305.5,39Q361,58,395,102.5Q429,147,460,198.5Q491,250,466.5,305.5Z;
+
+                        M408,287.5Q381,325,362.5,369Q344,413,297,407.5Q250,402,193.5,423.5Q137,445,109,396.5Q81,348,80,299Q79,250,62,191Q45,132,93,96.5Q141,61,195.5,70Q250,79,299.5,78.5Q349,78,366,125.5Q383,173,409,211.5Q435,250,408,287.5Z;
+
+                        M421.5,296Q409,342,384.5,391Q360,440,305,452Q250,464,188.5,464Q127,464,113.5,400.5Q100,337,91,293.5Q82,250,84.5,203Q87,156,123,124Q159,92,204.5,75.5Q250,59,300,67.5Q350,76,402,104Q454,132,444,191Q434,250,421.5,296Z;
+
+                        M458,310Q458,370,405,398Q352,426,301,416Q250,406,205.5,405Q161,404,111.5,381Q62,358,51,304Q40,250,69,206Q98,162,122,115.5Q146,69,198,55Q250,41,311.5,39Q373,37,413,85Q453,133,455.5,191.5Q458,250,458,310Z;
+
+                        M465.55227,312.01394Q465.04879,374.02788,412.04879,406.55924Q359.04879,439.09061,304.52439,424.55924Q250,410.02788,201.47212,413.55924Q152.94424,417.09061,95.38848,394.59409Q37.83273,372.09758,47.97909,311.04879Q58.12545,250,61.95121,196.93727Q65.77697,143.87455,106.39197,107.94773Q147.00697,72.02091,198.50348,36.87455Q250,1.72818,304.9547,30.94424Q359.90939,60.1603,370.70727,117.22303Q381.50515,174.28576,423.78045,212.14288Q466.05576,250,465.55227,312.01394Z;
+
+                        M400.5,288Q382,326,372,385.5Q362,445,306,428.5Q250,412,212.5,396.5Q175,381,122.5,367.5Q70,354,43,302Q16,250,55,205Q94,160,121,116.5Q148,73,199,53Q250,33,302,52Q354,71,371.5,120.5Q389,170,404,210Q419,250,400.5,288Z;
+
+                        M430,294.5Q405,339,384,392.5Q363,446,306.5,440.5Q250,435,198.5,431.5Q147,428,108,391.5Q69,355,66,302.5Q63,250,57.5,193Q52,136,91,88.5Q130,41,190,62.5Q250,84,290,98Q330,112,392,122Q454,132,454.5,191Q455,250,430,294.5Z;
+
+                        M466.5,305.5Q442,361,389.5,381Q337,401,293.5,450Q250,499,207,448.5Q164,398,127,370Q90,342,83,296Q76,250,80,202Q84,154,104.5,94Q125,34,187.5,27Q250,20,305.5,39Q361,58,395,102.5Q429,147,460,198.5Q491,250,466.5,305.5Z;
+
+                        "></animate>
+                    </path>
+                </svg>
+            </div>
+            <div class="liquid-shape">
+                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                    width="100%" id="blobSvg">
+                    <path fill="#6366f1">
+                        <animate attributeName="d" dur="20000ms" repeatCount="indefinite" values="
+                        M466.5,305.5Q442,361,389.5,381Q337,401,293.5,450Q250,499,207,448.5Q164,398,127,370Q90,342,83,296Q76,250,80,202Q84,154,104.5,94Q125,34,187.5,27Q250,20,305.5,39Q361,58,395,102.5Q429,147,460,198.5Q491,250,466.5,305.5Z;
+
+                        M408,287.5Q381,325,362.5,369Q344,413,297,407.5Q250,402,193.5,423.5Q137,445,109,396.5Q81,348,80,299Q79,250,62,191Q45,132,93,96.5Q141,61,195.5,70Q250,79,299.5,78.5Q349,78,366,125.5Q383,173,409,211.5Q435,250,408,287.5Z;
+
+                        M421.5,296Q409,342,384.5,391Q360,440,305,452Q250,464,188.5,464Q127,464,113.5,400.5Q100,337,91,293.5Q82,250,84.5,203Q87,156,123,124Q159,92,204.5,75.5Q250,59,300,67.5Q350,76,402,104Q454,132,444,191Q434,250,421.5,296Z;
+
+                        M458,310Q458,370,405,398Q352,426,301,416Q250,406,205.5,405Q161,404,111.5,381Q62,358,51,304Q40,250,69,206Q98,162,122,115.5Q146,69,198,55Q250,41,311.5,39Q373,37,413,85Q453,133,455.5,191.5Q458,250,458,310Z;
+
+                        M465.55227,312.01394Q465.04879,374.02788,412.04879,406.55924Q359.04879,439.09061,304.52439,424.55924Q250,410.02788,201.47212,413.55924Q152.94424,417.09061,95.38848,394.59409Q37.83273,372.09758,47.97909,311.04879Q58.12545,250,61.95121,196.93727Q65.77697,143.87455,106.39197,107.94773Q147.00697,72.02091,198.50348,36.87455Q250,1.72818,304.9547,30.94424Q359.90939,60.1603,370.70727,117.22303Q381.50515,174.28576,423.78045,212.14288Q466.05576,250,465.55227,312.01394Z;
+
+                        M400.5,288Q382,326,372,385.5Q362,445,306,428.5Q250,412,212.5,396.5Q175,381,122.5,367.5Q70,354,43,302Q16,250,55,205Q94,160,121,116.5Q148,73,199,53Q250,33,302,52Q354,71,371.5,120.5Q389,170,404,210Q419,250,400.5,288Z;
+
+                        M430,294.5Q405,339,384,392.5Q363,446,306.5,440.5Q250,435,198.5,431.5Q147,428,108,391.5Q69,355,66,302.5Q63,250,57.5,193Q52,136,91,88.5Q130,41,190,62.5Q250,84,290,98Q330,112,392,122Q454,132,454.5,191Q455,250,430,294.5Z;
+
+                        M466.5,305.5Q442,361,389.5,381Q337,401,293.5,450Q250,499,207,448.5Q164,398,127,370Q90,342,83,296Q76,250,80,202Q84,154,104.5,94Q125,34,187.5,27Q250,20,305.5,39Q361,58,395,102.5Q429,147,460,198.5Q491,250,466.5,305.5Z;
+
+                        "></animate>
+                    </path>
+                </svg>
+            </div>
+        </div>
+    </section>
+<!--about section ------------------------------------------------------------->
+    <section id="about" class="about">
+        <div class="img-about  scroll-scale">
+            <div class="about-content  scroll-scale">
+                <span>Let me introduce myself</span>
+                <h2>About Me</h2>
+                <h3>CS & AI Student @ FCAI-CU | C++ Programmer | Frontend Developer</h3>
+                <p>
+                "I don't just build websites, I bring ideas to life." 
+I'm Ahmed Mohamed Elsayed Tolba, a passionate Frontend Developer who loves creating modern, responsive, and user-friendly websites that look great and work perfectly on every device. With solid skills in HTML, CSS, JavaScript, and React, I specialize in turning designs into clean, functional, and engaging websites. I make sure every project is fast, optimized for performance, mobile-friendly, responsive, easy to use, and SEO-ready. I also provide ongoing support and maintenance to keep your website fresh, secure, and running at its best, so you can focus on growing your business while I handle the tech. Whether you need a personal portfolio, a landing page, or a full website redesign, I'm here to bring your vision to life. Let's work together to create something amazing.
+                </p>
+                <div class="about-info">
+                    <div class="info-item">
+                        <i class='bx bxs-graduation'></i>
+                        <div>
+                            <span>Education</span>
+                            <p>CS & AI Student @ FCAI-CU</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class='bx bxs-briefcase'></i>
+                        <div>
+                            <span>Role</span>
+                            <p>Frontend Trainee @ DEPI</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class='bx bxs-map'></i>
+                        <div>
+                            <span>Location</span>
+                            <p>Cairo, Egypt</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="btn-box">
+                    <a href="#contact" class="btn">Hire Me</a>
+                    <a href="Ahmed_Tolba.pdf" class="btn" download="Ahmed_Tolba_CV.pdf">Download CV</a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+<!--skills section ------------------------------------------------------------->
+    <section id="skills" class="skills">
+        <div class="main-text  scroll-scale">
+            <span>technical and professional</span>
+            <h2>My Skills</h2>
+        </div>
+
+        <div class="skills-main">
+            <div class="skill-left scroll-scale">
+                <h3>Technical Skills</h3>
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>c++</p>
+                        <p>85%</p>
+                    </div>
+                    <div class="bar">
+                        <span class="sql"></span>
+                    </div>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>React</p>
+                        <p>70%</p>
+                    </div>
+                    <div class="bar">
+                        <span class="react"></span>
+                    </div>
+                </div>
+
+
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>HTML</p>
+                        <p>100%</p>
+                    </div>
+                    <div class="bar">
+                        <span class="C"></span>
+                    </div>
+                </div>
+
+
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>Css</p>
+                        <p>90%</p>
+                    </div>
+                    <div class="bar">
+                        <span class="Css"></span>
+                    </div>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>JavaScript</p>
+                        <p>80%</p>
+                    </div>
+                    <div class="bar">
+                        <span class="javascript"></span>
+                    </div>
+                </div>
+
+                <div class="skill-bar">
+                    <div class="info">
+                        <p>PHP</p>
+                        <p>75%</p>
+                    </div>
+                    <div class="bar">
+                        <span class="php"></span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="skill-right scroll-scale">
+                <h3>Professional Skills</h3>
+                <div class="professional">
+                    <div class="box">
+                        <div class="circle" data-dots="80" data-percent="90"> </div>
+                        <div class="text">
+                            <big>90%</big>
+                            <small>Team Work</small>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div class="circle" data-dots="80" data-percent="85"> </div>
+
+                        <div class="text">
+                            <big>85%</big>
+                            <small>Creativity</small>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div class="circle" data-dots="85" data-percent="85"> </div>
+
+                        <div class="text">
+                            <big>85%</big>
+                            <small>Project Management</small>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div class="circle" data-dots="80" data-percent="88"> </div>
+
+                        <div class="text">
+                            <big>88%</big>
+                            <small>Communication</small>
+                        </div>
+                    </div>
+
+                     <div class="box">
+                        <div class="circle" data-dots="85" data-percent="87"> </div>
+
+                        <div class="text">
+                            <big>87%</big>
+                            <small>Problem-Solving</small>
+                        </div>
+                    </div>
+
+                     <div class="box">
+                        <div class="circle" data-dots="80" data-percent="85"> </div>
+
+                        <div class="text">
+                            <big>85%</big>
+                            <small>Time Management</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+<!-- Services Section-------------------------------------------------------------------------------------------- -->
+<div id="services" class="service-section">
+  <h1>Services</h1>
+
+  <div class="service-icons">
+    <div class="icon-box">
+      <i class='bx bxl-html5' style='color:#E44D26;'></i>
+      <h4>HTML</h4>
+    </div>
+
+    <div class="icon-box">
+      <i class='bx bxl-css3' style='color:#1572B6;'></i>
+      <h4>CSS</h4>
+    </div>
+
+    <div class="icon-box">
+      <i class='bx bxl-javascript' style='color:#F7DF1E;'></i>
+      <h4>JavaScript</h4>
+    </div>
+
+    <!-- ✅ React icon added here -->
+    <div class="icon-box">
+    <i class='bx bxl-react' style='color:#61DAFB;'></i>
+    <h4>React</h4>
+    </div>
+  </div>
+
+  <h2 class="front-end-title">Front End</h2>
+
+  <p>
+    Building responsive and interactive website designs using HTML, CSS, JS, and frameworks for your projects.
+  </p>
+</div>
+
+ <!--projects section ------------------------------------------------------------->
+    <section id="portfolio" class="portfolio">
+        <div class="main-text scroll-scale">
+            <h2>Latest Projects</h2>
+        </div>
+
+        <div class="portfolio-gallery scroll-bottom show-items">
+
+            <div class="port-box">
+                <div class="port-image">
+                    <img src="img/Screenshot 2025-10-16 234400.png" alt="GlOBALSTAY" loading="lazy" decoding="async">
+                </div>
+                <div class="port-content">
+                    <h3>GlOBALSTAY</h3>
+                    <p>
+                        🌍 GlobalStay – A modern hotel booking platform where travelers explore, book, and enjoy stays with ease.
+                        This project showcases my frontend development skills by creating an intuitive and user-friendly hotel booking experience.
+                        Built with HTML and modern web technologies, the platform features a clean design, responsive layout, and seamless user experience
+                        for travelers looking to find and book accommodations. The project demonstrates my ability to build functional, 
+                        visually appealing web applications that solve real-world problems.
+                    </p>
+                    <a href="https://github.com/ahmedtolba481/GlOBALSTAY" target="_blank" rel="noopener noreferrer" aria-label="View GlOBALSTAY project on GitHub"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+
+            <div class="port-box">
+                <div class="port-image">
+                    <img src="img/481127144-46b03239-076b-4ce9-8e4d-136a0ca4ade5.jpg" alt="Phoenix Project" loading="lazy" decoding="async">
+                </div>
+                <div class="port-content">
+                    <h3>The Phoenix Project</h3>
+                    <p>
+                        Phoenix is an online platform that transforms pre-loved items into new opportunities through recycling, 
+                        upcycling, and resale — connecting eco-conscious buyers and sellers who value sustainability. 
+                        Built with JavaScript and modern web technologies, this project focuses on creating a marketplace 
+                        for sustainable shopping. The platform enables users to buy and sell items while promoting environmental 
+                        consciousness. This project demonstrates my ability to build complex web applications with JavaScript, 
+                        handling user interactions, data management, and creating an engaging user experience.
+                    </p>
+                    <a href="https://github.com/The-PhoenixProject/The-Phoenix-Project" target="_blank" rel="noopener noreferrer" aria-label="View Phoenix Project on GitHub"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="port-box">
+               <div class="port-image">
+                    <img src="img/b2289b234843157.Y3JvcCwxNDQxLDExMjcsMTcsMzU.png" alt="Movie & Contact Form" loading="lazy" decoding="async">
+                </div>
+                <div class="port-content">
+                    <h3>Movie & Contact Form</h3>
+                    <p>
+                        A web application combining movie information display with a functional contact form. 
+                        Built using HTML and modern CSS, this project showcases my ability to create interactive forms 
+                        and display dynamic content. The application features a clean interface for browsing movie information 
+                        and includes a contact form for user inquiries. This project highlights my skills in form design, 
+                        validation, and creating user-friendly interfaces.
+                    </p>
+                    <a href="https://github.com/ahmedtolba481/movieandcontactform" target="_blank" rel="noopener noreferrer" aria-label="View Movie & Contact Form project on GitHub"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="port-box">
+                <div class="port-image">
+                    <img src="img/Screenshot 2025-11-03 142910.png" alt="Notes App" loading="lazy" decoding="async">
+                </div>
+                <div class="port-content">
+                    <h3>Notes App</h3>
+                    <p>
+                        A modern notes application built with JavaScript, providing users with a convenient way to create, 
+                        manage, and organize their notes. This project demonstrates my proficiency in JavaScript, DOM manipulation, 
+                        and creating interactive web applications. The app features a clean interface, real-time updates, 
+                        and efficient note management capabilities. Key features include creating new notes, editing existing ones, 
+                        and organizing content effectively.
+                    </p>
+                    <a href="https://github.com/ahmedtolba481/notes" target="_blank" rel="noopener noreferrer" aria-label="View Notes App project on GitHub"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="port-box">
+                <div class="port-image">
+                    <img src="img/Screenshot 2025-10-11 213652.png" alt="Watches Website" loading="lazy" decoding="async">
+                </div>
+                <div class="port-content">
+                    <h3>Watches Website</h3>
+                    <p>
+                        A stylish and modern website showcasing watches, built with CSS and HTML. This project demonstrates 
+                        my expertise in CSS styling, responsive design, and creating visually appealing layouts. The website 
+                        features elegant design elements, smooth animations, and a user-friendly interface for browsing 
+                        watch collections. This project highlights my ability to create beautiful, responsive web designs 
+                        that provide an excellent user experience across all devices.
+                    </p>
+                    <a href="https://github.com/ahmedtolba481/watches-by-ahmedtolba" target="_blank" rel="noopener noreferrer" aria-label="View Watches Website project on GitHub"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!--contact section ------------------------------------------------------------->
+    <section id="contact" class="contact">
+        <div class="main-text scroll-scale show-items">
+
+            <span>Get in touch</span>
+            <h2>Contact Me</h2>
+        </div>
+        <form id="contact-form" action="#" method="POST" class="scroll-bottom show-items" novalidate>
+            <div class="form-group">
+                <input type="text" id="name" name="name" placeholder="Your Name" required aria-label="Your Name" minlength="2" maxlength="50">
+                <span class="error-message" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" name="email" placeholder="Your Email" required aria-label="Your Email">
+                <span class="error-message" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+                <input type="text" id="subject" name="subject" placeholder="Subject" required aria-label="Subject" minlength="3" maxlength="100">
+                <span class="error-message" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+                <textarea id="message" name="message" cols="30" rows="10" placeholder="Your Message" required aria-label="Your Message" minlength="10" maxlength="1000"></textarea>
+                <span class="error-message" aria-live="polite"></span>
+            </div>
+            <div class="btn-box formBtn">
+                <button type="submit" class="btn" aria-label="Send message">Send Message</button>
+            </div>
+            <div class="form-success" aria-live="polite" role="status"></div>
+        </form>
+
+    </section>
+
+    <!--footer website ------------------------------------------------------------->
+    <footer>
+        <p class="scroll-scale">Copyright &copy; <span id="current-year"></span> Ahmed Tolba. All Rights Reserved.</p>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="scroll-to-top-btn" aria-label="Scroll to top">
+        <i class='bx bx-up-arrow-alt'></i>
+    </button>
+
+    <!-- 3D Background Shapes -->
+    <div class="background-3d">
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+    </div>
+
+    <script src="Script.js" defer></script>
+
+</body>
+
+</html>
