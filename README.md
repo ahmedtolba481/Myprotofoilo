@@ -27,4 +27,3 @@ Simply open `index.html` in a web browser to view the portfolio.
 ## License
 
 Personal portfolio project.
-
